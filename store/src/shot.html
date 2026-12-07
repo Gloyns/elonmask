@@ -3,7 +3,7 @@
 <style>
 html,body{margin:0;overflow:hidden}
 .canvas{width:1280px;height:800px;position:relative;display:grid;grid-template-columns:470px 1fr;gap:40px;align-items:center;padding:0 64px;
-  background:radial-gradient(900px 500px at 90% 0%,#fdecec,transparent 70%),#fff;}
+  background:#fff;}
 .copy h1{font-size:54px;line-height:1.05;margin:0 0 18px}
 .copy p{font-size:22px;color:#3f3f46;margin:0}
 .copy .brand{margin-bottom:28px;font-size:22px}
@@ -11,6 +11,7 @@ html,body{margin:0;overflow:hidden}
 .stage .demo{position:absolute;left:0;top:40px;width:560px;transform-origin:top left}
 .stage .pop{position:absolute;right:-10px;top:0;width:300px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.18),0 0 0 1px #e7e7ea;overflow:hidden}
 .solo{display:grid;place-items:center}
+.demo__feed[data-mode="blur"] .story.is-match > div{filter:blur(5px)}
 .tile{width:440px;height:280px;padding:28px;grid-template-columns:1fr;gap:0;align-content:center}
 .marquee{width:1400px;height:560px;grid-template-columns:620px 1fr}
 </style></head><body>

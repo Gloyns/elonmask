@@ -34,16 +34,16 @@ body_class: home
             <span class="pill">Hidden by Elon Mask · Show</span>
           </article>
           <article class="story">
-            <div class="story__thumb story__thumb--b"></div>
+            <div class="story__thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 13a8 5 0 0 1 16 0v4H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10v3M12 9v4M15 10v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <div class="story__text"><h3>Local bakery's sourdough wins national award</h3><p>The secret is a 40-year-old starter called Doug.</p></div>
           </article>
           <article class="story is-match">
-            <div class="story__thumb story__thumb--c"></div>
+            <div class="story__thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3 3 4 7 3 11H9C8 10 9 6 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 14l-2 4h3M15 14l2 4h-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
             <div class="story__text"><h3>Rocket test delayed again, says <span class="nm" data-orig="Musk">Musk</span></h3><p>The launch window moves to next month.</p></div>
             <span class="pill">Hidden by Elon Mask · Show</span>
           </article>
           <article class="story">
-            <div class="story__thumb story__thumb--d"></div>
+            <div class="story__thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>
             <div class="story__text"><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div>
           </article>
         </div>
@@ -71,23 +71,28 @@ body_class: home
       <h2>Three ways to deal with him</h2>
       <p>Pick one in the popup. Switch any time, and the page updates instantly without a reload.</p>
     </div>
-    <div class="modes">
-      <article class="mode">
-        <div class="mode__art mode__art--hide" aria-hidden="true"><span class="line"></span><span class="pill-mini">Hidden · Show</span><span class="line short"></span></div>
+    <ol class="ways">
+      <li class="way way--off">
+        <h3>Off</h3>
+        <p class="way__sample">Elon Musk said a thing again</p>
+        <p>What the page looks like now.</p>
+      </li>
+      <li class="way">
         <h3>Hide</h3>
-        <p>Removes the post, headline or paragraph that mentions him and leaves a small "Show" pill in case you're curious.</p>
-      </article>
-      <article class="mode">
-        <div class="mode__art mode__art--rename" aria-hidden="true"><span class="line"></span><span class="swap"><s>Elon Musk</s> Some Guy</span><span class="line short"></span></div>
+        <p class="way__sample"><span class="way__pill">Hidden by Elon Mask · Show</span></p>
+        <p>Removes the post, headline or paragraph and leaves a small Show button in case you're curious.</p>
+      </li>
+      <li class="way">
         <h3>Rename</h3>
+        <p class="way__sample"><span class="way__new">Some Guy</span> said a thing again</p>
         <p>Swaps his name for whatever you like. "Some Guy" is the default. You can do better.</p>
-      </article>
-      <article class="mode">
-        <div class="mode__art mode__art--blur" aria-hidden="true"><span class="line"></span><span class="blurred">Elon Musk said a thing</span><span class="line short"></span></div>
+      </li>
+      <li class="way">
         <h3>Blur</h3>
+        <p class="way__sample"><span class="way__blur" aria-hidden="true">Elon Musk said a thing again</span><span class="sr">Blurred headline</span></p>
         <p>Blurs anything that mentions him, photos included. One click reveals it.</p>
-      </article>
-    </div>
+      </li>
+    </ol>
 
     <div class="features">
       <div class="feature"><h3>Whole posts, not just words</h3><p>On X, Reddit, YouTube, Facebook, LinkedIn, Bluesky, Threads, Google News and Hacker News it hides the entire post or video card.</p></div>
@@ -111,11 +116,11 @@ body_class: home
     {% include store-button.html where="how" %}
   </div>
   <figure class="split__art">
-    <img src="/assets/img/popup.png" alt="The Elon Mask popup showing the mode picker, sensitivity and site pause" width="320" height="554" loading="lazy">
+    <img src="/assets/img/popup.png" alt="The Elon Mask popup showing the mode picker, sensitivity and site pause" width="320" height="539" loading="lazy">
   </figure>
 </section>
 
-<section class="band band--dark" id="privacy">
+<section class="band band--red" id="privacy">
   <div class="wrap privacy-callout">
     <img src="/assets/img/mask.svg" alt="" width="64" height="64">
     <div>
