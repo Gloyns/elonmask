@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<style>
+html,body{margin:0;overflow:hidden}
+.canvas{width:1280px;height:800px;position:relative;display:grid;grid-template-columns:470px 1fr;gap:40px;align-items:center;padding:0 64px;
+  background:radial-gradient(900px 500px at 90% 0%,#fdecec,transparent 70%),#fff;}
+.copy h1{font-size:54px;line-height:1.05;margin:0 0 18px}
+.copy p{font-size:22px;color:#3f3f46;margin:0}
+.copy .brand{margin-bottom:28px;font-size:22px}
+.stage{position:relative;height:640px}
+.stage .demo{position:absolute;left:0;top:40px;width:560px;transform-origin:top left}
+.stage .pop{position:absolute;right:-10px;top:0;width:300px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.18),0 0 0 1px #e7e7ea;overflow:hidden}
+.solo{display:grid;place-items:center}
+.tile{width:440px;height:280px;padding:28px;grid-template-columns:1fr;gap:0;align-content:center}
+.marquee{width:1400px;height:560px;grid-template-columns:620px 1fr}
+</style></head><body>
+<div id="root"></div>
+<script>
+const p=new URLSearchParams(location.search);
+const v=p.get('v');
+const feed=(mode)=>`
+<div class="demo"><div class="demo__bar"><span class="demo__dots"><i></i><i></i><i></i></span><span class="demo__url">news.example.com</span></div>
+<div class="demo__feed" data-mode="${mode}">
+ <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3><span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div><button class="pill">Hidden by Elon Mask · Show</button></article>
+ <article class="story"><div class="story__thumb story__thumb--b"></div><div><h3>Local bakery's sourdough wins national award</h3><p>The secret is a 40-year-old starter called Doug.</p></div></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--c"></div><div><h3>Rocket test delayed again, says <span class="nm">${mode==='replace'?'Some Guy':'Musk'}</span></h3><p>The launch window moves to next month.</p></div><button class="pill">Hidden by Elon Mask · Show</button></article>
+ <article class="story"><div class="story__thumb story__thumb--d"></div><div><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3>What <span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> said this week, explained</h3><p>A long read.</p></div><button class="pill">Hidden by Elon Mask · Show</button></article>
+</div></div>`;
+const brand=`<div class="brand"><img src="../../assets/img/mask.svg" width="40" height="40" alt=""><span>Elon Mask</span></div>`;
+const shots={
+ hide:{h:'Hide him.<br>Keep the news.',s:'Posts, headlines and videos that mention Elon Musk disappear. A small "Show" pill lets you peek.',m:'hide',pop:'popup-hide.png'},
+ rename:{h:'Or rename him<br>to anything.',s:'"Some Guy" is the default. Pick your own and every mention changes instantly.',m:'replace',pop:'popup-rename.png'},
+ blur:{h:'Or just<br>blur it out.',s:'Stories and photos that mention him are blurred. One click reveals them.',m:'blur',pop:'popup-blur.png'},
+ sites:{h:'Whole posts on<br>your feeds.',s:'Hides entire posts on X, Reddit, YouTube, Facebook, LinkedIn, Bluesky, Threads, Google News and Hacker News. Pause it on any site in one click.',m:'hide',pop:'popup-hide.png'},
+ privacy:{h:'Nothing leaves<br>your browser.',s:'No data collected. No accounts. No analytics. No network requests. Free, with no ads.',m:'off',pop:'popup-hide.png'},
+};
+const r=document.getElementById('root');
+if(v==='tile'){
+ r.innerHTML=`<div class="canvas tile">${brand}<h1 style="font-size:38px;margin:14px 0 8px">The internet, minus one guy.</h1><p style="font-size:17px">Hide, blur or rename Elon Musk on any site.</p></div>`;
+} else if(v==='marquee'){
+ r.innerHTML=`<div class="canvas marquee"><div class="copy">${brand}<h1 style="font-size:64px">The internet,<br>minus one guy.</h1><p>Hide, blur or rename Elon Musk on any website. Free and private.</p></div><div class="stage" style="height:480px">${feed('hide')}<img class="pop" style="width:260px;top:-20px" src="popup-hide.png"></div></div>`;
+} else {
+ const s=shots[v];
+ r.innerHTML=`<div class="canvas"><div class="copy">${brand}<h1>${s.h}</h1><p>${s.s}</p></div><div class="stage">${feed(s.m)}<img class="pop" src="${s.pop}"></div></div>`;
+}
+</script></body></html>

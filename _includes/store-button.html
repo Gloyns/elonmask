@@ -1,0 +1,5 @@
+<a class="btn btn--primary{% if include.size %} btn--{{ include.size }}{% endif %}" href="{{ site.store_url }}" rel="noopener" aria-label="Add Elon Mask to Chrome, free" data-cta="{{ include.where | default: 'page' }}">
+  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span>{{ include.label | default: "Add to Chrome" }}</span>
+  {% unless include.nofree %}<span class="btn__note">It's free</span>{% endunless %}
+</a>

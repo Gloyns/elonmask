@@ -1,0 +1,16 @@
+- q: Is it free?
+  a: Yes. No ads, no upsell, no account.
+- q: Does it collect my data?
+  a: No. It reads pages only inside your browser to find mentions, and it never sends anything anywhere. Your settings are saved in your Chrome profile. The [privacy policy](/privacy/) has the details.
+- q: Why does it need access to every website?
+  a: Mentions can turn up anywhere, so the extension has to be able to look at whatever page you open. It only looks for his name, and you can pause it on any site with one click.
+- q: Which sites does it work on?
+  a: Any normal website. On X, Reddit, YouTube, Facebook, LinkedIn, Bluesky, Threads, Google News and Hacker News it hides the whole post, not just a line.
+- q: Will it hide "musk" perfume or other people called Elon?
+  a: Not on the default Smart setting. It only catches "Musk" or "Elon" on their own once a page has mentioned him by full name. Switch to Strict for full name only, or Broad to catch everything.
+- q: Does it work in Edge, Brave or Arc?
+  a: It works in Brave, Arc, Opera and other Chromium browsers that install from the Chrome Web Store. Edge needs "Allow extensions from other stores" turned on first.
+- q: Is this affiliated with Elon Musk or his companies?
+  a: No. Elon Mask is an independent project and isn't affiliated with, endorsed by or connected to Elon Musk, Tesla, SpaceX, X Corp. or any of his companies.
+- q: Something got hidden that shouldn't have been.
+  a: Click the "Show" pill to see it, or pause the extension on that site. Then [tell us](/support/) so we can fix the rule.

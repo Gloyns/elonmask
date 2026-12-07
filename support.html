@@ -1,0 +1,24 @@
+---
+title: Support
+lead: Found a bug, a site it misses, or something hidden by mistake? Tell us.
+permalink: /support/
+---
+<p>Most questions are answered in the <a href="/#faq">FAQ</a> and the <a href="/install/">install guide</a>.</p>
+
+<form class="form" action="https://formspree.io/f/{{ site.contact_form_id }}" method="POST">
+  <label>Your name <input type="text" name="name" autocomplete="name" required></label>
+  <label>Email <small>So we can reply. Nothing else.</small><input type="email" name="_replyto" autocomplete="email" required></label>
+  <label>What's it about?
+    <select name="topic">
+      <option>Something was hidden by mistake</option>
+      <option>A mention was missed</option>
+      <option>Bug or problem</option>
+      <option>Feature idea</option>
+      <option>Something else</option>
+    </select>
+  </label>
+  <label>Message <small>Include the page address if it's about a specific site.</small><textarea name="message" rows="7" required></textarea></label>
+  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+  <button class="btn btn--primary" type="submit">Send message</button>
+  <p class="meta">We'll only use your details to reply. See the <a href="/privacy/">privacy policy</a>.</p>
+</form>

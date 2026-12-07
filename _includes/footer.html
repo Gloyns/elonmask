@@ -1,39 +1,20 @@
-<!-- begin footer -->
 <footer class="footer">
-
-  <div class="footer__inner">
-
-    <div class="container">
-      <div class="footer__author">
-        <div class="footer__author-info">
-          <h3 class="footer__author-name">{{site.data.settings.author.author__name}}</h3>
-          {% if site.data.settings.social %}
-          <div class="social">
-            <ul class="social__list list-reset">
-              {% for social in site.data.settings.social %}
-              <li class="social__item">
-                <a class="social__link" href="{{social.link}}" target="_blank" rel="noopener"
-                  aria-label="Social link"><i class="ion {{social.icon}}"></i></a>
-              </li>
-              {% endfor %}
-            </ul>
-          </div>
-          {% endif %}
-          <p class="footer__author-bio">{{site.data.settings.author.author__bio}}</p>
-        </div>
-      </div>
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/"><img src="/assets/img/mask.svg" alt="" width="28" height="28"><span>Elon Mask</span></a>
+      <p>Filter Elon Musk out of the web. Free, private and open about it.</p>
     </div>
-
-    <div class="footer__bg lazy" data-bg="{{site.data.settings.footer__background__image}}"></div>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="{{ site.store_url }}" rel="noopener">Chrome Web Store</a>
+      <a href="/install/">Install and use</a>
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/changelog/">What's new</a>
+      <a href="/support/">Support</a>
+    </nav>
   </div>
-
-  <div class="container">
-    <div class="row">
-      <div class="col col-12">
-        <div class="copyright">{{site.time | date: '%Y'}} &copy; <a href="/">{{site.data.settings.title}}</a>.</div>
-      </div>
-    </div>
+  <div class="wrap footer__legal">
+    <p>Elon Mask is an independent project. It isn't affiliated with, endorsed by or connected to Elon Musk, Tesla, SpaceX, X Corp. or any related company. Chrome is a trademark of Google LLC.</p>
+    <p>&copy; {{ site.time | date: '%Y' }} Elon Mask</p>
   </div>
-
 </footer>
-<!-- end footer -->

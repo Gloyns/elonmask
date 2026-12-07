@@ -1,14 +1,134 @@
 ---
 layout: default
-image: '/images/01-1.jpg'
+title: Elon Mask – Filter Elon Musk out of the web
+body_class: home
 ---
+<section class="hero">
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow">Free Chrome extension</p>
+      <h1>The internet, minus <span class="redact" data-text="one guy">one guy</span>.</h1>
+      <p class="lead">Elon Mask hides, blurs or renames Elon Musk on any website. Your feed, your rules, and nothing you read ever leaves your browser.</p>
+      <div class="hero__actions">
+        {% include store-button.html size="lg" where="hero" %}
+        <a class="btn btn--ghost btn--lg" href="#how">See how it works</a>
+      </div>
+      <ul class="hero__proof">
+        <li>No data collected</li>
+        <li>Works on X, Reddit and YouTube</li>
+        <li>Undo with one click</li>
+      </ul>
+    </div>
 
-{% include section-hero.html %}
+    <div class="demo" data-demo>
+      <div class="demo__bar">
+        <span class="demo__dots"><i></i><i></i><i></i></span>
+        <span class="demo__url">news.example.com</span>
+      </div>
+      <div class="demo__tabs" role="tablist" aria-label="Try a mode">
+        <button role="tab" aria-selected="true" data-mode="hide">Hide</button>
+        <button role="tab" aria-selected="false" data-mode="replace">Rename</button>
+        <button role="tab" aria-selected="false" data-mode="blur">Blur</button>
+        <button role="tab" aria-selected="false" data-mode="off">Off</button>
+      </div>
+      <div class="demo__feed" data-mode="hide">
+        <article class="story is-match">
+          <div class="story__thumb story__thumb--a"></div>
+          <div><h3><span class="nm" data-alt="Some Guy">Elon Musk</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div>
+          <button class="pill" tabindex="-1">Hidden by Elon Mask · Show</button>
+        </article>
+        <article class="story">
+          <div class="story__thumb story__thumb--b"></div>
+          <div><h3>Local bakery's sourdough wins national award</h3><p>The secret is a 40-year-old starter called Doug.</p></div>
+        </article>
+        <article class="story is-match">
+          <div class="story__thumb story__thumb--c"></div>
+          <div><h3>Rocket test delayed again, says <span class="nm" data-alt="Some Guy">Musk</span></h3><p>The launch window moves to next month.</p></div>
+          <button class="pill" tabindex="-1">Hidden by Elon Mask · Show</button>
+        </article>
+        <article class="story">
+          <div class="story__thumb story__thumb--d"></div>
+          <div><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div>
+        </article>
+      </div>
+      <p class="demo__caption" aria-live="polite">Hide removes the whole story. Click "Show" to peek.</p>
+    </div>
+  </div>
+</section>
 
-{% include section-logos.html %}
+<section class="band" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Three ways to deal with him</h2>
+      <p>Pick one in the popup. Switch any time, and the page updates instantly without a reload.</p>
+    </div>
+    <div class="modes">
+      <article class="mode">
+        <div class="mode__art mode__art--hide" aria-hidden="true"><span class="line"></span><span class="pill-mini">Hidden · Show</span><span class="line short"></span></div>
+        <h3>Hide</h3>
+        <p>Removes the post, headline or paragraph that mentions him and leaves a small "Show" pill in case you're curious.</p>
+      </article>
+      <article class="mode">
+        <div class="mode__art mode__art--rename" aria-hidden="true"><span class="line"></span><span class="swap"><s>Elon Musk</s> Some Guy</span><span class="line short"></span></div>
+        <h3>Rename</h3>
+        <p>Swaps his name for whatever you like. "Some Guy" is the default. You can do better.</p>
+      </article>
+      <article class="mode">
+        <div class="mode__art mode__art--blur" aria-hidden="true"><span class="line"></span><span class="blurred">Elon Musk said a thing</span><span class="line short"></span></div>
+        <h3>Blur</h3>
+        <p>Blurs anything that mentions him, photos included. One click reveals it.</p>
+      </article>
+    </div>
 
-{% include section-features.html %}
+    <div class="features">
+      <div class="feature"><h3>Whole posts, not just words</h3><p>On X, Reddit, YouTube, Facebook, LinkedIn, Bluesky, Threads, Google News and Hacker News it hides the entire post or video card.</p></div>
+      <div class="feature"><h3>Smart matching</h3><p>Leaves musk perfume and other Elons alone. Lone "Musk" only counts once a page has used his full name.</p></div>
+      <div class="feature"><h3>Pause on any site</h3><p>Need to read one article? Switch it off for that site and nowhere else.</p></div>
+      <div class="feature"><h3>See what it caught</h3><p>A count on the toolbar icon shows how many mentions were filtered on the page.</p></div>
+      <div class="feature"><h3>Fast on endless feeds</h3><p>New posts are checked in the background as you scroll, so pages stay smooth.</p></div>
+      <div class="feature"><h3>Private by design</h3><p>No accounts, no analytics in the extension, no network requests. Ever.</p></div>
+    </div>
+  </div>
+</section>
 
-{% include section-testimonials.html %}
+<section class="wrap split" id="how">
+  <div class="split__copy">
+    <h2>Set up in ten seconds</h2>
+    <ol class="steps">
+      <li><strong>Add it to Chrome.</strong> One click from the Chrome Web Store.</li>
+      <li><strong>Pin the mask.</strong> Click the puzzle piece in your toolbar and pin Elon Mask so it's always handy.</li>
+      <li><strong>Pick your mode.</strong> Hide, Rename or Blur. That's it. Go read the news in peace.</li>
+    </ol>
+    {% include store-button.html where="how" %}
+  </div>
+  <figure class="split__art">
+    <img src="/assets/img/popup.png" alt="The Elon Mask popup showing the mode picker, sensitivity and site pause" width="320" height="554" loading="lazy">
+  </figure>
+</section>
 
-{% include section-blog.html %}
+<section class="band band--dark" id="privacy">
+  <div class="wrap privacy-callout">
+    <img src="/assets/img/mask.svg" alt="" width="64" height="64">
+    <div>
+      <h2>What you read is your business</h2>
+      <p>Elon Mask works entirely inside your browser. It doesn't collect, store or send anything about the pages you visit. Your settings sync through your own Chrome profile, and that's all.</p>
+      <a class="text-link" href="/privacy/">Read the privacy policy</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap faq" id="faq">
+  <h2>Questions</h2>
+  {% for item in site.data.faq %}
+  <details class="faq__item">
+    <summary>{{ item.q }}</summary>
+    <div>{{ item.a | markdownify }}</div>
+  </details>
+  {% endfor %}
+</section>
+
+<section class="wrap final-cta">
+  <h2>Ready for a quieter internet?</h2>
+  <p>Free, takes ten seconds, and you can undo it with one click.</p>
+  {% include store-button.html size="lg" where="footer-cta" %}
+</section>

@@ -1,53 +1,30 @@
-#-------------------------------
-# General Site Settings
 title: Elon Mask
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://elonmask.lol" # the base hostname & protocol for your site, e.g. http://example.com
-
-
-#-------------------------------
-# Build Settings
-markdown: kramdown
+tagline: Filter Elon Musk out of the web
+description: >-
+  Elon Mask is a free Chrome extension that hides, blurs or renames Elon Musk
+  on any website. Pause it on any site. Nothing you read ever leaves your browser.
+url: "https://elonmask.lol"
+baseurl: ""
+lang: en_AU
+logo: /assets/img/mask-512.png
 permalink: pretty
+
+store_url: "https://chromewebstore.google.com/detail/elon-mask/hepdnchbiknelagihklkjbailkjmddng"
+version: "2.0"
+contact_form_id: mvgonred
+
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-feed
+  - jekyll-seo-tag
 
-paginate: 8
-paginate_path: "/blog/page/:num"
-
-
-#-------------------------------
-# Collections
-collections:
-  features:
-    output: true
-    permalink: /features/:name
-  pages:
-    output: true
-    permalink: /:name
-  posts:
-    output: true
-    permalink: /blog/:slug
-
-# Pages Path
 defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "default"
-  - scope:
-      path: ""
-      type: "pages"
-    values:
-      layout: "page"
-  - scope:
-      path: ""
-      type: "posts"
-    values:
-      layout: "post"
+  - scope: { path: "" }
+    values: { layout: page }
 
-sass:
-  sass_dir: _sass
-  style: compressed
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .vscode
+  - store
