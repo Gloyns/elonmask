@@ -7,7 +7,7 @@ body_class: home
   <div class="wrap hero__inner">
     <div class="hero__copy">
       <p class="eyebrow">Free Chrome extension</p>
-      <h1>The internet, minus <span class="redact" data-text="one guy">one guy</span>.</h1>
+      <h1>The internet, minus one guy.</h1>
       <p class="lead">Elon Mask hides, blurs or renames Elon Musk on any website. Your feed, your rules, and nothing you read ever leaves your browser.</p>
       <div class="hero__actions">
         {% include store-button.html size="lg" where="hero" %}
@@ -18,6 +18,7 @@ body_class: home
         <li>Free, no ads, no account</li>
         <li>Undo with one click</li>
       </ul>
+      <p class="catch"><strong>What's the catch?</strong> There isn't one. Honestly, we found him a bit much too, so we built this for ourselves and figured you might like it.</p>
     </div>
 
     <div class="demo" data-demo>
@@ -28,8 +29,8 @@ body_class: home
       </div>
       <div class="demo__body">
         <div class="demo__feed" data-mode="off">
-          <article class="story is-match">
-            <div class="story__thumb story__thumb--a"></div>
+          <article class="story story--feature is-match">
+            <figure class="story__photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Elon_Musk_2015.jpg/480px-Elon_Musk_2015.jpg" alt="Elon Musk" width="480" height="704" loading="eager" referrerpolicy="no-referrer"></figure>
             <div class="story__text"><h3><span class="nm" data-orig="Elon Musk">Elon Musk</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div>
             <span class="pill">Hidden by Elon Mask · Show</span>
           </article>
@@ -56,6 +57,7 @@ body_class: home
 
         <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l15 9.5-6.6 1.3 3.9 7.4-2.9 1.5-3.9-7.4L4 19z" fill="#141416" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
       </div>
+      <p class="demo__credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Elon_Musk_2015.jpg" rel="noopener">Steve Jurvetson</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a></p>
       <div class="demo__foot">
         <p class="demo__caption" aria-live="polite">A normal news page. Plenty of him.</p>
         <button class="demo__pause" type="button" aria-pressed="false">Pause</button>

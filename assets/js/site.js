@@ -38,7 +38,7 @@
     feed.dataset.mode = mode;
     ['hide', 'replace', 'blur'].forEach((m) => seg(m).classList.toggle('on', m === mode));
     mini.classList.toggle('is-replace', mode === 'replace');
-    const filtered = mode === 'off' ? 0 : mode === 'replace' ? names.length : matches.length;
+    const filtered = { off: 0, hide: matches.length, replace: names.length, blur: 1 }[mode];
     count.textContent = filtered;
     badge.hidden = !filtered;
     badge.textContent = filtered;
@@ -64,7 +64,7 @@
     const x = r.left - b.left + r.width * dx - 4;
     const y = r.top - b.top + r.height * dy - 2;
     cursor.style.transform = `translate(${x}px, ${y}px)`;
-    await wait(750);
+    await wait(430);
   }
 
   async function click(el) {
@@ -81,7 +81,7 @@
     for (const ch of str) {
       text.textContent += ch;
       setName(text.textContent);
-      await wait(110 + Math.random() * 90);
+      await wait(55 + Math.random() * 45);
     }
   }
 
@@ -89,7 +89,7 @@
     while (text.textContent.length) {
       text.textContent = text.textContent.slice(0, -1);
       setName(text.textContent);
-      await wait(45);
+      await wait(25);
     }
   }
 
@@ -105,48 +105,34 @@
     while (id === run) {
       reset();
       say('A normal news page. Plenty of him.');
-      await wait(1600);
+      await wait(900);
 
       await moveTo(seg('hide'));
       await click(seg('hide'));
       setMode('hide');
-      say('Hide: stories about him disappear.');
-      await wait(1700);
-
-      const pill = matches[0].querySelector('.pill');
-      await moveTo(pill, 0.3);
-      await click(pill);
-      matches[0].classList.add('is-revealed');
-      say('Curious? Click "Show" to peek.');
-      await wait(1800);
-      matches[0].classList.remove('is-revealed');
+      say('Hide: stories about him, photo and all, disappear.');
+      await wait(1300);
 
       await moveTo(seg('replace'));
       await click(seg('replace'));
       setMode('replace');
       text.textContent = 'Some Guy';
       say('Rename: call him whatever you like.');
-      await wait(900);
+      await wait(500);
       await moveTo(input, 0.85);
       await click(input);
       await erase();
       await type('That Rocket Guy');
       input.classList.remove('focus');
       say('Every headline changes as you type.');
-      await wait(2000);
+      await wait(1300);
 
       await moveTo(seg('blur'));
       await click(seg('blur'));
       restoreNames();
       setMode('blur');
-      say('Blur: fogged over until you click.');
-      await wait(1600);
-
-      await moveTo(matches[1], 0.6, 0.5);
-      await click(matches[1]);
-      matches[1].classList.add('is-revealed');
-      say('One click reveals it. Your call.');
-      await wait(2200);
+      say('Blur: his photo is blurred. The story stays.');
+      await wait(1700);
     }
   }
 

@@ -41,6 +41,9 @@ We use Cloudflare Web Analytics to count visits. It doesn't use cookies, doesn't
 ### Contact form
 If you use the [support form](/support/), we receive the name, email address and message you enter, through our form provider [Formspree](https://formspree.io/legal/privacy-policy). We use them only to reply to you, and we delete messages when they're no longer needed. Don't include anything sensitive.
 
+### Images from Wikimedia Commons
+The demo on the homepage shows a photo loaded from Wikimedia Commons, so your browser requests it from Wikimedia's servers. See the [Wikimedia privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
+
 ### Hosting
 The site is served through Cloudflare, which processes standard request data such as IP addresses to deliver and protect the site.
 
