@@ -14,8 +14,8 @@ body_class: home
         <a class="btn btn--ghost btn--lg" href="#how">See how it works</a>
       </div>
       <ul class="hero__proof">
-        <li>No data collected</li>
-        <li>Works on X, Reddit and YouTube</li>
+        <li>We collect none of your data</li>
+        <li>Free, no ads, no account</li>
         <li>Undo with one click</li>
       </ul>
     </div>
@@ -24,34 +24,42 @@ body_class: home
       <div class="demo__bar">
         <span class="demo__dots"><i></i><i></i><i></i></span>
         <span class="demo__url">news.example.com</span>
+        <img class="demo__ext" src="/assets/img/mask.svg" alt="" width="20" height="20"><span class="demo__badge" hidden>3</span>
       </div>
-      <div class="demo__tabs" role="tablist" aria-label="Try a mode">
-        <button role="tab" aria-selected="true" data-mode="hide">Hide</button>
-        <button role="tab" aria-selected="false" data-mode="replace">Rename</button>
-        <button role="tab" aria-selected="false" data-mode="blur">Blur</button>
-        <button role="tab" aria-selected="false" data-mode="off">Off</button>
+      <div class="demo__body">
+        <div class="demo__feed" data-mode="off">
+          <article class="story is-match">
+            <div class="story__thumb story__thumb--a"></div>
+            <div class="story__text"><h3><span class="nm" data-orig="Elon Musk">Elon Musk</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div>
+            <span class="pill">Hidden by Elon Mask · Show</span>
+          </article>
+          <article class="story">
+            <div class="story__thumb story__thumb--b"></div>
+            <div class="story__text"><h3>Local bakery's sourdough wins national award</h3><p>The secret is a 40-year-old starter called Doug.</p></div>
+          </article>
+          <article class="story is-match">
+            <div class="story__thumb story__thumb--c"></div>
+            <div class="story__text"><h3>Rocket test delayed again, says <span class="nm" data-orig="Musk">Musk</span></h3><p>The launch window moves to next month.</p></div>
+            <span class="pill">Hidden by Elon Mask · Show</span>
+          </article>
+          <article class="story">
+            <div class="story__thumb story__thumb--d"></div>
+            <div class="story__text"><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div>
+          </article>
+        </div>
+
+        <div class="mini" aria-hidden="true">
+          <div class="mini__head"><img src="/assets/img/mask.svg" alt="" width="18" height="18"><strong>Elon Mask</strong><span class="mini__count"><b>0</b> filtered</span></div>
+          <div class="mini__seg"><span data-m="hide">Hide</span><span data-m="replace">Rename</span><span data-m="blur">Blur</span></div>
+          <div class="mini__field"><span>Call him</span><span class="mini__input"><span class="mini__text"></span><i class="mini__caret"></i></span></div>
+        </div>
+
+        <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l15 9.5-6.6 1.3 3.9 7.4-2.9 1.5-3.9-7.4L4 19z" fill="#141416" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
       </div>
-      <div class="demo__feed" data-mode="hide">
-        <article class="story is-match">
-          <div class="story__thumb story__thumb--a"></div>
-          <div><h3><span class="nm" data-alt="Some Guy">Elon Musk</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div>
-          <button class="pill" tabindex="-1">Hidden by Elon Mask · Show</button>
-        </article>
-        <article class="story">
-          <div class="story__thumb story__thumb--b"></div>
-          <div><h3>Local bakery's sourdough wins national award</h3><p>The secret is a 40-year-old starter called Doug.</p></div>
-        </article>
-        <article class="story is-match">
-          <div class="story__thumb story__thumb--c"></div>
-          <div><h3>Rocket test delayed again, says <span class="nm" data-alt="Some Guy">Musk</span></h3><p>The launch window moves to next month.</p></div>
-          <button class="pill" tabindex="-1">Hidden by Elon Mask · Show</button>
-        </article>
-        <article class="story">
-          <div class="story__thumb story__thumb--d"></div>
-          <div><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div>
-        </article>
+      <div class="demo__foot">
+        <p class="demo__caption" aria-live="polite">A normal news page. Plenty of him.</p>
+        <button class="demo__pause" type="button" aria-pressed="false">Pause</button>
       </div>
-      <p class="demo__caption" aria-live="polite">Hide removes the whole story. Click "Show" to peek.</p>
     </div>
   </div>
 </section>
