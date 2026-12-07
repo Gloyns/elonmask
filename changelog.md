@@ -5,6 +5,7 @@ permalink: /changelog/
 ---
 
 ## 2.0 · December 2026
+
 A complete rebuild.
 
 - **New modes.** Choose Hide, Rename or Blur in one place. Hidden items leave a "Show" pill so you can peek.
@@ -21,4 +22,5 @@ A complete rebuild.
 Your settings from version 1 carry over automatically.
 
 ## 1.0 · December 2024
+
 First release: block, blur images or replace his name.

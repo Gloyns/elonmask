@@ -5,6 +5,7 @@ permalink: /install/
 ---
 
 ## Install
+
 1. Open the [Elon Mask page on the Chrome Web Store]({{ site.store_url }}) in Chrome.
 2. Click **Add to Chrome**, then **Add extension**.
 3. Click the puzzle piece in the toolbar and pin **Elon Mask** so the red mask is always visible.
@@ -12,6 +13,7 @@ permalink: /install/
 It works straight away on any page you open. Pages that were already open start filtering after a refresh.
 
 ## Use the popup
+
 Click the red mask in the toolbar.
 
 | Setting | What it does |
@@ -24,6 +26,7 @@ Click the red mask in the toolbar.
 | Show count on icon | Shows how many mentions were filtered on the page. |
 
 ## Tips
+
 - Click a **Show** pill or a blurred item to see what was filtered.
 - Something hidden by mistake? Pause the site, then [let us know](/support/) so we can improve the rules.
 - Using Brave, Arc or Opera? Install from the same Chrome Web Store link.
