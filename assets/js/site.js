@@ -105,7 +105,7 @@
     while (id === run) {
       reset();
       say('A normal news page. Plenty of him.');
-      await wait(900);
+      await wait(2200);
 
       await moveTo(seg('hide'));
       await click(seg('hide'));
@@ -149,6 +149,25 @@
   });
 
   new IntersectionObserver(([e]) => (visible = e.isIntersecting)).observe(demo);
+
+  // Lock the demo's height to its tallest state so switching modes never moves the page around it.
+  function lockHeight() {
+    body.style.height = '';
+    const was = feed.dataset.mode;
+    const shown = names.map((el) => el.textContent);
+    const wasReplace = mini.classList.contains('is-replace');
+    feed.dataset.mode = 'off';
+    mini.classList.add('is-replace');
+    names.forEach((el) => (el.textContent = 'That Rocket Guy'));
+    const h = body.offsetHeight;
+    mini.classList.toggle('is-replace', wasReplace);
+    names.forEach((el, i) => (el.textContent = shown[i]));
+    feed.dataset.mode = was;
+    body.style.height = `${h}px`;
+  }
+  lockHeight();
+  demo.querySelector('.story__photo img')?.addEventListener('load', lockHeight);
+  addEventListener('resize', lockHeight);
 
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
     staticView();

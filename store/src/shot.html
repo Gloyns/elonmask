@@ -22,11 +22,11 @@ const v=p.get('v');
 const feed=(mode)=>`
 <div class="demo"><div class="demo__bar"><span class="demo__dots"><i></i><i></i><i></i></span><span class="demo__url">news.example.com</span></div>
 <div class="demo__feed" data-mode="${mode}">
- <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3><span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div><button class="pill">Hidden by Elon Mask · Show</button></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3><span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div><button class="pill">Hidden · Show</button></article>
  <article class="story"><div class="story__thumb story__thumb--b"></div><div><h3>Local bakery's sourdough wins national award</h3><p>The secret is a 40-year-old starter called Doug.</p></div></article>
- <article class="story is-match"><div class="story__thumb story__thumb--c"></div><div><h3>Rocket test delayed again, says <span class="nm">${mode==='replace'?'Some Guy':'Musk'}</span></h3><p>The launch window moves to next month.</p></div><button class="pill">Hidden by Elon Mask · Show</button></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--c"></div><div><h3>Rocket test delayed again, says <span class="nm">${mode==='replace'?'Some Guy':'Musk'}</span></h3><p>The launch window moves to next month.</p></div><button class="pill">Hidden · Show</button></article>
  <article class="story"><div class="story__thumb story__thumb--d"></div><div><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div></article>
- <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3>What <span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> said this week, explained</h3><p>A long read.</p></div><button class="pill">Hidden by Elon Mask · Show</button></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3>What <span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> said this week, explained</h3><p>A long read.</p></div><button class="pill">Hidden · Show</button></article>
 </div></div>`;
 const brand=`<div class="brand"><img src="../../assets/img/mask.svg" width="40" height="40" alt=""><span>Elon Mask</span></div>`;
 const shots={
