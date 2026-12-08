@@ -20,7 +20,7 @@ The internet, minus one guy.
 Elon Mask filters Elon Musk out of the websites you read. Pick how you want him handled and the page updates instantly.
 
 THREE MODES
-• Hide: removes posts, headlines and paragraphs that mention him, with a small "Show" pill if you're curious.
+• Hide: removes posts, headlines and paragraphs that mention him, completely.
 • Rename: swaps his name for anything you like. "Some Guy" is the default.
 • Blur: blurs mentions and his photos. One click reveals them.
 

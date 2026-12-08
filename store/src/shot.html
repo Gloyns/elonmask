@@ -12,6 +12,7 @@ html,body{margin:0;overflow:hidden}
 .stage .pop{position:absolute;right:-10px;top:0;width:300px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.18),0 0 0 1px #e7e7ea;overflow:hidden}
 .solo{display:grid;place-items:center}
 button.pill{border:0}
+.demo__feed[data-mode="hide"] .story.is-match{display:none}
 .demo__feed[data-mode="blur"] .story.is-match > div{filter:blur(5px)}
 .tile{width:440px;height:280px;padding:28px;grid-template-columns:1fr;gap:0;align-content:center}
 .marquee{width:1400px;height:560px;grid-template-columns:620px 1fr}
@@ -23,15 +24,15 @@ const v=p.get('v');
 const feed=(mode)=>`
 <div class="demo"><div class="demo__bar"><span class="demo__dots"><i></i><i></i><i></i></span><span class="demo__url">news.example.com</span></div>
 <div class="demo__feed" data-mode="${mode}">
- <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3><span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div><button class="pill">Hidden · Show</button></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3><span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> announces yet another thing</h3><p>Markets react to the latest announcement.</p></div></article>
  <article class="story"><div class="story__thumb story__thumb--b"></div><div><h3>Local bakery's sourdough wins national award</h3><p>The secret is a 40-year-old starter called Doug.</p></div></article>
- <article class="story is-match"><div class="story__thumb story__thumb--c"></div><div><h3>Rocket test delayed again, says <span class="nm">${mode==='replace'?'Some Guy':'Musk'}</span></h3><p>The launch window moves to next month.</p></div><button class="pill">Hidden · Show</button></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--c"></div><div><h3>Rocket test delayed again, says <span class="nm">${mode==='replace'?'Some Guy':'Musk'}</span></h3><p>The launch window moves to next month.</p></div></article>
  <article class="story"><div class="story__thumb story__thumb--d"></div><div><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div></article>
- <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3>What <span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> said this week, explained</h3><p>A long read.</p></div><button class="pill">Hidden · Show</button></article>
+ <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3>What <span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> said this week, explained</h3><p>A long read.</p></div></article>
 </div></div>`;
 const brand=`<div class="brand"><img src="../../assets/img/mask.svg" width="40" height="40" alt=""><span>Elon Mask</span></div>`;
 const shots={
- hide:{h:'Hide him.<br>Keep the news.',s:'Posts, headlines and videos that mention Elon Musk disappear. A small "Show" pill lets you peek.',m:'hide',pop:'popup-hide.png'},
+ hide:{h:'Hide him.<br>Keep the news.',s:'Posts, headlines and videos that mention Elon Musk disappear. Pause on any site to see them again.',m:'hide',pop:'popup-hide.png'},
  rename:{h:'Or rename him<br>to anything.',s:'"Some Guy" is the default. Pick your own and every mention changes instantly.',m:'replace',pop:'popup-rename.png'},
  blur:{h:'Or just<br>blur it out.',s:'Stories and photos that mention him are blurred. One click reveals them.',m:'blur',pop:'popup-blur.png'},
  sites:{h:'Whole posts on<br>your feeds.',s:'Hides entire posts on X, Reddit, YouTube, Facebook, LinkedIn, Bluesky, Threads, Google News and Hacker News. Pause it on any site in one click.',m:'hide',pop:'popup-hide.png'},

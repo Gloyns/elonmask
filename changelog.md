@@ -8,7 +8,7 @@ permalink: /changelog/
 
 A complete rebuild.
 
-- **New modes.** Choose Hide, Rename or Blur in one place. Hidden items leave a "Show" pill so you can peek.
+- **New modes.** Choose Hide, Rename or Blur in one place. Hide removes the whole post or headline.
 - **Instant and reversible.** Changing a setting updates the page straight away, and switching off restores it exactly. No reloads.
 - **Whole posts.** On X, Reddit, YouTube, Facebook, LinkedIn, Bluesky, Threads, Google News and Hacker News it hides the entire post or card.
 - **Smarter matching.** Strict, Smart and Broad settings. Smart ignores "musk" perfume and lone "Musk" unless the page names him in full.

@@ -157,9 +157,11 @@
     const shown = names.map((el) => el.textContent);
     const wasReplace = mini.classList.contains('is-replace');
     feed.dataset.mode = 'off';
+    feed.classList.add('is-measuring');
     mini.classList.add('is-replace');
     names.forEach((el) => (el.textContent = 'That Rocket Guy'));
     const h = body.offsetHeight;
+    feed.classList.remove('is-measuring');
     mini.classList.toggle('is-replace', wasReplace);
     names.forEach((el, i) => (el.textContent = shown[i]));
     feed.dataset.mode = was;

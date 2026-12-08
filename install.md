@@ -27,6 +27,6 @@ Click the red mask in the toolbar.
 
 ## Tips
 
-- Click a **Show** pill or a blurred item to see what was filtered.
+- Pause it on a site to see what was hidden there, or click a blurred item to reveal it.
 - Something hidden by mistake? Pause the site, then [let us know](/support/) so we can improve the rules.
 - Using Brave, Arc or Opera? Install from the same Chrome Web Store link.
