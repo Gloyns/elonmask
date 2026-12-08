@@ -38,7 +38,7 @@
     feed.dataset.mode = mode;
     ['hide', 'replace', 'blur'].forEach((m) => seg(m).classList.toggle('on', m === mode));
     mini.classList.toggle('is-replace', mode === 'replace');
-    const filtered = { off: 0, hide: matches.length, replace: names.length, blur: 1 }[mode];
+    const filtered = { off: 0, hide: matches.length, replace: names.length, blur: matches.length }[mode];
     count.textContent = filtered;
     badge.hidden = !filtered;
     badge.textContent = filtered;
@@ -131,7 +131,7 @@
       await click(seg('blur'));
       restoreNames();
       setMode('blur');
-      say('Blur: his photo is blurred. The story stays.');
+      say('Blur: his photo and the stories about him are blurred.');
       await wait(1700);
     }
   }
