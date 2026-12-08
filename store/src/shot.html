@@ -12,6 +12,7 @@ html,body{margin:0;overflow:hidden}
 .stage .pop{position:absolute;right:-10px;top:0;width:300px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.18),0 0 0 1px #e7e7ea;overflow:hidden}
 .solo{display:grid;place-items:center}
 button.pill{border:0}
+.story.x{display:none}
 .demo__feed[data-mode="hide"] .story.is-match{display:none}
 .demo__feed[data-mode="blur"] .story.is-match > div{filter:blur(5px)}
 .tile{width:440px;height:280px;padding:28px;grid-template-columns:1fr;gap:0;align-content:center}
@@ -29,6 +30,8 @@ const feed=(mode)=>`
  <article class="story is-match"><div class="story__thumb story__thumb--c"></div><div><h3>Rocket test delayed again, says <span class="nm">${mode==='replace'?'Some Guy':'Musk'}</span></h3><p>The launch window moves to next month.</p></div></article>
  <article class="story"><div class="story__thumb story__thumb--d"></div><div><h3>Five weeknight dinners under 30 minutes</h3><p>Number three is basically just toast. We stand by it.</p></div></article>
  <article class="story is-match"><div class="story__thumb story__thumb--a"></div><div><h3>What <span class="nm">${mode==='replace'?'Some Guy':'Elon Musk'}</span> said this week, explained</h3><p>A long read.</p></div></article>
+ <article class="story${mode==='hide'?'':' x'}"><div class="story__thumb"></div><div><h3>Community garden doubles in size</h3><p>Volunteers planted 300 tomato seedlings in a weekend.</p></div></article>
+ <article class="story${mode==='hide'?'':' x'}"><div class="story__thumb"></div><div><h3>Your library card now gets you museum passes</h3><p>Free entry on weekdays, just ask at the desk.</p></div></article>
 </div></div>`;
 const brand=`<div class="brand"><img src="../../assets/img/mask.svg" width="40" height="40" alt=""><span>Elon Mask</span></div>`;
 const shots={
